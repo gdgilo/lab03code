@@ -6,7 +6,6 @@ from enum import StrEnum, auto
 from random import Random
 from typing import Protocol
 
-
 class MoleState(StrEnum):
     INACTIVE = 'inactive'
     ACTIVE = 'active'
@@ -105,7 +104,7 @@ class WhacAMoleModel:
         self._config = config
         self._hammer = hammer
         self._turn = 1
-        self._moles: list[Mole] = []
+        self._moles: list[Mole] = mole
         self._total_points = 0
         self._is_game_over = False
 
